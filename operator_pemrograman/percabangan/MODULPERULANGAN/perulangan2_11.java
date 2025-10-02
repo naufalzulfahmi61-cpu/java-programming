@@ -1,0 +1,25 @@
+package percabangan.MODULPERULANGAN;
+
+import java.util.Scanner;
+
+public class perulangan2_11 {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+        System.out.println("Input");
+        int n = input.nextInt();
+
+        System.out.println("Output");
+        for (int i = 1; i <= n; i++) {
+            for(int j = 1; j <= n; j++){
+                if (==1 || i == n || j == 1 || j == n || i == j ) {
+                    System.out.println("* ");
+                } else {
+                    System.out.println(" ");
+                }
+            }
+            System.out.println();
+        }
+
+    }
+    
+}
